@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its computational proof certificates, please cite it as below."
+title: "Exact GCT and Border Apolarity Atlas for 3x3 Matrix Multiplication (<3,3,3> at r = 17)"
+authors:
+  - family-names: "Panchal"
+    given-names: "Vishnu Kumar"
+    city: "Kota"
+    region: "Rajasthan"
+    country: "IN"
+date-released: "2026-12-29"
+license: "MIT"
+keywords:
+  - geometric-complexity-theory
+  - matrix-multiplication
+  - border-rank
+  - border-apolarity
+  - algebraic-complexity
+  - hilbert-schemes
