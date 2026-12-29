@@ -1,14 +1,16 @@
 {
   "repository_title": "Exact GCT & Border Apolarity Atlas for 3x3 Matrix Multiplication (<3,3,3> at r = 17)",
+  "version": "1.3.0",
   "author": "Vishnu Kumar Panchal",
+  "email": "vishnu.eibil@gmail.com",
   "location": "Kota, Rajasthan, India",
   "year": 2026,
-  "stages_covered": "Stages 1 through 7 (14 Provers)",
+  "stages_covered": "Stages 1 through 8.5 (19 Provers, 16 Pre-Generated Certificates)",
   "files": [
     {
       "path": "README.md",
-      "bytes": 6472,
-      "sha256": "912230c5761edc6eca27b2477df93a994e156aa081955218fcfa0ada29e14802"
+      "bytes": 8853,
+      "sha256": "eb02fe8e0ec6af634a44029768f768423da87f6c64639bef1e0fac666e132742"
     },
     {
       "path": "LICENSE",
@@ -17,13 +19,13 @@
     },
     {
       "path": "CITATION.cff",
-      "bytes": 538,
-      "sha256": "b2e495df37862e6a7a07cea6e56ca4587283e9c958cf2900387dc003ce2376b1"
+      "bytes": 638,
+      "sha256": "fe4b405050e720b40f2c4144d76aa41fb5337dd7b3d252abc0feca4636e8e84b"
     },
     {
       "path": "run_all_gct_stages.py",
-      "bytes": 2645,
-      "sha256": "3bc8a93e5818bbb134c389016d2d7f86a07b3edd8dc64f03262465e792fc6983"
+      "bytes": 3338,
+      "sha256": "9cd311563a6406d25d5e99b62349a5432b613597e326d7423e4b87d1371bdd86"
     },
     {
       "path": "provers/gct_lab_stage1.py",
@@ -96,6 +98,31 @@
       "sha256": "ca8ad70317f8932213762ce85b2ebf269bbd40ca248c3ce1aa95875b58139a5d"
     },
     {
+      "path": "provers/gct_lab_stage8_2_qc_rational_closure.py",
+      "bytes": 20128,
+      "sha256": "7fedde27ea82d79ff0849b315fcc7c3cf11dfb4dcf99d724c6cc7136f0ebce46"
+    },
+    {
+      "path": "provers/gct_lab_stage8_3_d41_d67_closure.py",
+      "bytes": 28826,
+      "sha256": "8e999fee8c36aad426d2f0351f0b77b548fb2185b117c8425092046d41f19ba6"
+    },
+    {
+      "path": "provers/gct_lab_stage8_4_final_orbits_and_p1_closure.py",
+      "bytes": 29687,
+      "sha256": "ab09cbb03ae385d34cb6c87e82e160a998ddcc38581b8dc6d835dfae1b62e583"
+    },
+    {
+      "path": "provers/gct_lab_stage8_5_pade_and_final_closures.py",
+      "bytes": 30530,
+      "sha256": "573c5af2173a377bd2d6924eade921cab243f03fac4ba073d8965a70102b4ecd"
+    },
+    {
+      "path": "provers/gct_lab_stage8_higher_order_massey.py",
+      "bytes": 28676,
+      "sha256": "5f028e212e1675ddf672033502424d2bf8996cd343b3ad8edac9ff63e24c24bd"
+    },
+    {
       "path": "certificates/gct_stage1_report.json",
       "bytes": 8568,
       "sha256": "de69bf32af79eae6a42e79c03d8ac3f9717cc7ad03ac103cfcb41ddb3ac17db8"
@@ -154,6 +181,26 @@
       "path": "certificates/gct_stage6_r17_global_map_report.json",
       "bytes": 4566,
       "sha256": "b0550a013e98deb2f66361f98dfad92c5cbe17bd5e8f6e2e8c4000848b3562b1"
+    },
+    {
+      "path": "certificates/gct_stage8_2_qc_rational_closure_report.json",
+      "bytes": 1476,
+      "sha256": "a09a3f570c0c1ee699715ae820aa3aa676ff6ed02e6dafe0dc30b7f5e39ad497"
+    },
+    {
+      "path": "certificates/gct_stage8_3_d41_d67_closure_report.json",
+      "bytes": 1776,
+      "sha256": "a314bb9004cf328c8ef0eb5d4ab626ee1323f5260df2cfda95e6bfdb4183ca34"
+    },
+    {
+      "path": "certificates/gct_stage8_5_pade_and_final_closures_report.json",
+      "bytes": 2693,
+      "sha256": "3ae22100d27e0cb0dc415367d90b6db7b3f9d1d535a3815809cada8ab9486895"
+    },
+    {
+      "path": "certificates/gct_stage8_higher_order_massey_report.json",
+      "bytes": 2962,
+      "sha256": "a1cc59a4f56edcf235b5249689dd024a0c309da0b57ba72285f67d180d6397a5"
     }
   ]
 }

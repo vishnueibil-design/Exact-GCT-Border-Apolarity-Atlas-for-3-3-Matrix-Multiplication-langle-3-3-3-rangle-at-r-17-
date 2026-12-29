@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
-# Author: Vishnu Kumar Panchal (Kota, Rajasthan, India) | 2026
-"""Run all 14 GCT Research Suite stages (Stages 1 through 7) sequentially."""
+# Author: Vishnu Kumar Panchal (vishnu.eibil@gmail.com) | Kota, Rajasthan, India | 2026
+"""Run all 19 GCT Research Suite stages (Stages 1 through 8.5) sequentially."""
 
 import os
 import subprocess
@@ -22,6 +22,11 @@ STAGES = [
     ("Stage 6.4: Active P^1 & Top Discrete Hubs Closure", ["provers/gct_lab_stage6_4_hub_and_p1_closure.py"]),
     ("Stage 6.5: Final 7 Orbits Closure (424/424 = 100.0%)", ["provers/gct_lab_stage6_5_final_7_orbits_closure.py"]),
     ("Stage 7: Parametric Symbolic P^1, #156 16/16 & 3-Prime Verification", ["provers/gct_lab_stage7_parametric_and_multiprime.py"]),
+    ("Stage 8: Higher-Order Massey Cone C_2 & 3rd/4th-Order Closure (D#20, D#55)", ["provers/gct_lab_stage8_higher_order_massey.py"]),
+    ("Stage 8.2: Exact Rational-Curve Closure of Q_C (5/5 D#20 & D#55)", ["provers/gct_lab_stage8_2_qc_rational_closure.py"]),
+    ("Stage 8.3: Exact Formal Closure of Core Hubs D#41 & D#67 (+ D#12, D#54)", ["provers/gct_lab_stage8_3_d41_d67_closure.py"]),
+    ("Stage 8.4: Final 5 Symmetry Classes C_2 Cones & Higher-Order Audit", ["provers/gct_lab_stage8_4_final_orbits_and_p1_closure.py"]),
+    ("Stage 8.5: Vector Pade & Deg-6 Arc Closure (P1g#193/205 & D#157/177)", ["provers/gct_lab_stage8_5_pade_and_final_closures.py"]),
 ]
 
 
@@ -41,7 +46,7 @@ def main() -> None:
             sys.exit(res.returncode)
         print(f"<<< PASSED {label} in {time.perf_counter() - t0:.2f}s")
 
-    print(f"\nALL {len(STAGES)} GCT STAGES (1 THROUGH 7) PASSED SUCCESSFULLY in {time.perf_counter() - t_start:.2f}s!")
+    print(f"\nALL {len(STAGES)} GCT STAGES (1 THROUGH 8.5) PASSED SUCCESSFULLY in {time.perf_counter() - t_start:.2f}s!")
 
 
 if __name__ == "__main__":
