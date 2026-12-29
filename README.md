@@ -1,4 +1,5 @@
 # Exact GCT & Border Apolarity Atlas for 3x3 Matrix Multiplication (`<3,3,3>` at `r = 17`)
+[![DOI](https://zenodo.org)](https://doi.org) 10.5281/zenodo.25734110
 
 **Author:** Vishnu Kumar Panchal  
 **Location:** Kota, Rajasthan, India  
